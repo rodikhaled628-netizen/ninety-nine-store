@@ -233,4 +233,16 @@ h1 {
     .login-box {
         padding: 30px 25px;
     }
+    .glass-nav {
+        padding: 10px 15px;
+        width: 92%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .glass-nav a {
+        margin: 0;
+        font-size: 0.85rem;
+        padding: 5px 10px;
+    }
 }
