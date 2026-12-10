@@ -159,15 +159,16 @@ body {
 
 @media (max-width: 600px) {
     .glass-nav {
-        padding: 10px 15px;
-        width: 92%;
+        padding: 8px 10px;
+        width: 94%;
         display: flex;
-        justify-content: space-around;
+        justify-content: space-between;
         align-items: center;
     }
     .glass-nav a {
         margin: 0;
-        font-size: 0.85rem;
-        padding: 5px 10px;
+        font-size: 0.78rem;
+        padding: 6px 10px;
+        white-space: nowrap;
     }
 }
